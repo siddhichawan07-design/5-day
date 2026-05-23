@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Open When...</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+  <p class="day">
+    DAY 5
+  </p>
+
+  <h1>
+    Open when... ✨
+  </h1>
+
+  <p class="reminder">
+    Reminder:
+    you are deeply loved.
+  </p>
+
+  <!-- 🌙 INTRO CARD -->
+
+<div class="card"
+onclick="openLetter(
+'Its not just for birthday 🌙',
+'You can hear these whenever you need me.',
+'intro.ogg'
+)">
+
+<span>✨</span>
+
+<h2>
+  Open before everything
+</h2>
+
+</div>
+
+    <!-- 💌 CARD 1 -->
+
+    <div class="card"
+    onclick="openLetter(
+'When you miss me 🌙',
+'If you miss me, just remember that somewhere there is a person whose day becomes softer because you exist in it.',
+'miss.ogg'
+)">
+
+      <span>💌</span>
+
+      <h2>
+        Open when you miss me
+      </h2>
+
+    </div>
+
+    <!-- 🌧️ CARD 2 -->
+
+    <div class="card"
+    onclick="openLetter(
+'When life feels heavy 🌧️',
+'You do not always have to stay strong alone. Rest a little… I’m here for you.',
+'harddays.ogg'
+)">
+
+      <span>☁️</span>
+
+      <h2>
+        Open when life feels heavy
+      </h2>
+
+    </div>
+
+    <!-- 🌃 CARD 3 -->
+
+    <div class="card"
+    onclick="openLetter(
+'When you cannot sleep 🌃',
+'I hope one day we sit together at 2AM, talking softly while the whole world sleeps.',
+'sleep.ogg'
+)">
+
+      <span>🌙</span>
+
+      <h2>
+        Open when you cannot sleep
+      </h2>
+
+    </div>
+
+    <!-- ⚡ CARD 4 -->
+
+    <div class="card"
+    onclick="openLetter(
+'When you need motivation ⚡',
+'You are doing much better than your overthinking allows you to believe.',
+'motivation.ogg'
+)">
+
+      <span>✨</span>
+
+      <h2>
+        Open when you need motivation
+      </h2>
+
+    </div>
+
+    <!-- 🫀 SPECIAL CARD -->
+
+    <div class="card special"
+    onclick="openLetter(
+'One last thing 🫀',
+'No matter how difficult life gets, please never forget that you are deeply loved.',
+'difficult.ogg'
+)">
+
+      <span>🫀</span>
+
+      <h2>
+        Open only on difficult days
+      </h2>
+
+    </div>
+
+    <!-- CLOSING CARD -->
+
+    <div class="card special"
+    onclick="openLetter(
+'Thats all for now baby',
+'Coming with more suprising gifts.',
+'closing.ogg'
+)">
+
+      <span>💕</span>
+
+      <h2>
+        Happy Birthday In Advance Baby
+      </h2>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- 🌌 POPUP -->
+
+<div class="popup"
+id="popup">
+
+  <div class="popup-card">
+
+    <h2 id="popupTitle">
+      title
+    </h2>
+
+    <p id="popupText">
+      text
+    </p>
+
+    <!-- 🎧 VOICE NOTE -->
+
+    <audio controls id="voiceNote">
+    </audio>
+
+    <button onclick="closePopup()">
+      close
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

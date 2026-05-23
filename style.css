@@ -1,0 +1,311 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#050816;
+  color:white;
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+  min-height:100vh;
+  position:relative;
+}
+
+/* 🌌 Background */
+
+.bg{
+  position:fixed;
+  inset:0;
+
+  background:
+  radial-gradient(circle at top,
+  rgba(124,58,237,.35),
+  transparent 40%),
+
+  radial-gradient(circle at bottom,
+  rgba(236,72,153,.2),
+  transparent 40%);
+}
+
+/* ✨ Floating Particles */
+
+body::before{
+
+  content:'';
+
+  position:fixed;
+  inset:0;
+
+  background-image:
+  radial-gradient(
+  rgba(255,255,255,.15) 1px,
+  transparent 1px);
+
+  background-size:35px 35px;
+
+  animation:floatParticles 25s linear infinite;
+
+  pointer-events:none;
+}
+
+@keyframes floatParticles{
+
+  from{
+    transform:translateY(0);
+  }
+
+  to{
+    transform:translateY(-120px);
+  }
+}
+
+/* 🌙 Main */
+
+.container{
+
+  width:90%;
+  max-width:430px;
+
+  margin:auto;
+
+  min-height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+
+  position:relative;
+  z-index:2;
+
+  padding:50px 0;
+}
+
+.day{
+
+  letter-spacing:5px;
+
+  opacity:.6;
+
+  margin-bottom:20px;
+
+  font-size:.8rem;
+
+  text-align:center;
+}
+
+h1{
+
+  text-align:center;
+
+  font-size:2.8rem;
+
+  margin-bottom:15px;
+}
+
+.reminder{
+
+  text-align:center;
+
+  margin-bottom:40px;
+
+  opacity:.7;
+
+  color:#f9a8d4;
+
+  line-height:1.8;
+}
+
+/* 🌌 Cards */
+
+.cards{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:20px;
+}
+
+.card{
+
+  background:rgba(255,255,255,.06);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  backdrop-filter:blur(18px);
+
+  padding:28px 22px;
+
+  border-radius:28px;
+
+  cursor:pointer;
+
+  transition:.4s ease;
+
+  position:relative;
+
+  overflow:hidden;
+}
+
+/* ✨ Glow Effect */
+
+.card::before{
+
+  content:'';
+
+  position:absolute;
+
+  width:180px;
+  height:180px;
+
+  background:
+  radial-gradient(
+  rgba(236,72,153,.18),
+  transparent 70%);
+
+  top:-80px;
+  right:-80px;
+}
+
+.card:hover{
+
+  transform:translateY(-5px);
+}
+
+.card:active{
+
+  transform:scale(.97);
+
+  box-shadow:
+  0 0 25px rgba(236,72,153,.25);
+}
+
+.card span{
+
+  font-size:2rem;
+}
+
+.card h2{
+
+  margin-top:15px;
+
+  font-size:1.1rem;
+
+  line-height:1.6;
+}
+
+/* 🌙 Popup */
+
+.popup{
+
+  position:fixed;
+
+  inset:0;
+
+  background:rgba(0,0,0,.7);
+
+  display:none;
+
+  justify-content:center;
+
+  align-items:center;
+
+  padding:20px;
+
+  z-index:99;
+}
+
+.popup-card{
+
+  width:100%;
+  max-width:350px;
+
+  background:#111827;
+
+  padding:35px 25px;
+
+  border-radius:28px;
+
+  text-align:center;
+
+  animation:popup .5s ease;
+
+  box-shadow:
+  0 0 40px rgba(236,72,153,.15);
+}
+
+.popup-card h2{
+
+  margin-bottom:20px;
+
+  color:#f9a8d4;
+}
+
+.popup-card p{
+
+  line-height:1.9;
+
+  opacity:.8;
+}
+
+/* 🎧 Audio */
+
+audio{
+
+  width:100%;
+
+  margin-top:22px;
+
+  border-radius:20px;
+}
+
+/* ✨ Button */
+
+.popup-card button{
+
+  margin-top:28px;
+
+  border:none;
+
+  padding:14px 24px;
+
+  border-radius:50px;
+
+  background:
+  linear-gradient(
+  135deg,
+  #7c3aed,
+  #ec4899);
+
+  color:white;
+
+  cursor:pointer;
+}
+
+@keyframes popup{
+
+  from{
+    opacity:0;
+    transform:scale(.8);
+  }
+
+  to{
+    opacity:1;
+    transform:scale(1);
+  }
+}
+
+.cards{
+  padding-bottom:40px;
+}
+
+.special{
+  border:
+  1px solid rgba(249,168,212,.35);
+}
